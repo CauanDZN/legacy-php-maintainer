@@ -144,7 +144,7 @@ Antes de submeter:
 
 ```bash
 # Clone
-git clone https://github.com/seu-usuario/legacy-php-maintainer.git
+git clone https://github.com/CauanDZN/legacy-php-maintainer.git
 cd legacy-php-maintainer
 
 # Crie uma branch

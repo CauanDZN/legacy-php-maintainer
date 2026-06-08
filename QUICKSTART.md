@@ -6,7 +6,7 @@ Comece a usar Legacy PHP Maintainer em **5 minutos**.
 
 ```bash
 # Em seu projeto PHP legado
-git clone https://github.com/seu-usuario/legacy-php-maintainer.git temp
+git clone https://github.com/CauanDZN/legacy-php-maintainer.git temp
 cp temp/CLAUDE.md ./
 cp temp/README.md ./README.legacy-php-maintainer.md
 cp -r temp/.claude ./

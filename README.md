@@ -45,7 +45,7 @@ Se você mantém sistemas PHP antigos em produção, sabe que usar IA generativa
 cd seu-projeto-legado
 
 # Copie os arquivos deste repositório
-git clone https://github.com/seu-usuario/legacy-php-maintainer.git
+git clone https://github.com/CauanDZN/legacy-php-maintainer.git
 cp -r legacy-php-maintainer/CLAUDE.md ./
 cp -r legacy-php-maintainer/.claude ./
 ```
